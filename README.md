@@ -377,12 +377,14 @@ Road Map:
 - [x] Implement the random 5 man team generator. 
 - [x] Add the ability to save, view, and delete favorite teams.
 - [x] Make and merge the save/load feature by using a seperate Git branch.
-- [] Create a graphical user interface (GUI) with the protraits of the operators.
-- [] Add a interactive map visual
-- [] Implement more advanced map specifc strategies and site recommendations.
-- [] Add operator statistics and current game balancing updates.
+- [ ] Create a graphical user interface (GUI) with the protraits of the operators.
+- [ ] Add a interactive map visual
+- [ ] Implement more advanced map specifc strategies and site recommendations.
+- [ ] Add operator statistics and current game balancing updates.
 
 
 
-VideoLink (I had a 9 minute video to start so sorry if it is choppy and I do not go over everything I have because it is too big for a 4 min video. Thank you for understanding): 
+Demo: 
+(I had a 9 minute video to start so sorry if it is choppy and I do not go over everything I have because it is too big for a 4 min video. Thank you for understanding): 
+
 https://youtu.be/OrMm2s7H5dk?is=-2nc2QvUCt6Hlq43
