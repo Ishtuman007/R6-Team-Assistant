@@ -12,7 +12,11 @@ How It Works:
 
 R6 Team Assistant loads both the operator and map information from CSV files and gives users a few different options.
 
-Users can build a team manually or generate a random full team. They can select a map, bomb site, attacking or defending side, and operator bans. This is all analyzed to then in manual mode recommend available operators based on what roles and utility are missing. Users can also save complete teams if they wish under a name and view, load, or delete them.////updated diagram/////
+Users can build a team manually or generate a random full team. They can select a map, bomb site, attacking or defending side, and operator bans. This is all analyzed to then in manual mode recommend available operators based on what roles and utility are missing. Users can also save complete teams if they wish under a name and view, load, or delete them. 
+
+Here is the System Diagram:
+
+![R6 Team Assistant System Diagram](docs/System-Diagram.png)
 
 All Features:
 
@@ -380,4 +384,5 @@ Road Map:
 
 
 
-VideoLink: //not done//
+VideoLink (I had a 9 minute video to start so sorry if it is choppy and I do not go over everything I have because it is too big for a 4 min video. Thank you for understanding): 
+https://youtu.be/OrMm2s7H5dk?is=-2nc2QvUCt6Hlq43
